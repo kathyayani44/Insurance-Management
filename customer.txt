@@ -1,0 +1,6 @@
+Customer Details 
+Customer ID:CUST101
+Name: AK
+Age:20
+City:Hyd
+Policy ID:POL1001
